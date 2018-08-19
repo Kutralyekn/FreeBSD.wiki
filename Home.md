@@ -6,4 +6,5 @@
 - Hard Disk:        50 GB
 
 ## Procedures:
-- [Install XFCE Desktop Environment](install_XFCE)
+- [Install Some Utilities](install_utils).
+- [Install XFCE Desktop Environment](install_XFCE).
