@@ -9,6 +9,7 @@
 - Install XFCE
 ```
 # pkg install xfce
+# echo ". /usr/local/etc/xdg/xfce4/xinitrc" > ~/.xinitrc
 ```
 ## References:
 - [Oficial FreeBSD Documentation](https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/x11.html).
