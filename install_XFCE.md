@@ -1,0 +1,14 @@
+# Install XFCE Desktop Environment.
+## Procedure:
+- Install Xorg
+```
+# pkg install xorg
+# pw groupmod video -m root || pw groupmod wheel -m root
+# pkg install urwfonts
+```
+- Install XFCE
+```
+# pkg install xfce
+```
+## References:
+- [Oficial FreeBSD Documentation](https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/x11.html).
