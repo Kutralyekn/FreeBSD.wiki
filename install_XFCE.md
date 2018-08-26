@@ -11,6 +11,14 @@
 # pkg install xfce
 # echo ". /usr/local/etc/xdg/xfce4/xinitrc" > ~/.xinitrc
 ```
+- VirtualBox (To identify graphics/audio drivers)
+```
+# pkg install virtualbox-ose-additions
+# sysrc vboxguest_enable="YES"
+# sysrc vboxservice_enable="YES"
+# service vboxservice start
+# reboot
+```
 ## References:
 - [Oficial FreeBSD Documentation](https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/x11.html).
 
