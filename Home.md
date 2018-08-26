@@ -9,3 +9,4 @@
 - [Install Some Utilities](install_utils).
 - [Install XFCE Desktop Environment](install_XFCE).
 - [Set Unix Shell Bash](set_unix_shell_bash).
+- [Install Python3-virtualenv](install_python3_virtualenv).
