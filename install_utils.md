@@ -12,5 +12,9 @@
 ```
 # chsh -s bash
 ```
+- Generate SSH Key
+```
+# ssh-keygen
+```
 
 ### [Back to Wiki](https://github.com/kutralyekn/FreeBSD/wiki).
