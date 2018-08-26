@@ -8,5 +8,9 @@
 ```
 # pkg install terminator
 ```
+- Set Bash Shell
+```
+# chsh -s bash
+```
 
 ### [Back to Wiki](https://github.com/kutralyekn/FreeBSD/wiki).
