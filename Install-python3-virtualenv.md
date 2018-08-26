@@ -1,5 +1,5 @@
 # Install Python3-virtualenv
-
+Shell: Bash
 ## Procedure
 - Install Python3
 ```
@@ -19,7 +19,7 @@
 ```
 # virtualenv -p python3 VE_NAME
 # cd VE_NAME
-# source bin/activate.csh
+# source bin/activate
 ```
 
 ## Official Documentation:
