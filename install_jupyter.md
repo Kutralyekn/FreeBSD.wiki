@@ -12,3 +12,4 @@ Procedure inside of python-3.6 virtual environment.
 ```
 ## Oficial Documentation
 - [Install Sqlite3](https://www.freshports.org/databases/sqlite3/).
+### [Back to Wiki](https://github.com/kutralyekn/FreeBSD/wiki).
