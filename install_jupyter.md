@@ -1,5 +1,5 @@
 # Install Jupyter
-Procedure inside of virtual environment.
+Procedure inside of python-3.6 virtual environment.
 ## Procedure
 - Install Jupyter
 ```
