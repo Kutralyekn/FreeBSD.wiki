@@ -9,3 +9,4 @@
 - [Install Some Utilities](install_utils).
 - [Install XFCE Desktop Environment](install_XFCE).
 - [Install Python3-virtualenv](install_python3_virtualenv).
+- [Install Jupyter](install_jupyter).
