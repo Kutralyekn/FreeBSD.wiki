@@ -1,0 +1,14 @@
+# Install Jupyter
+Procedure inside of virtual environment.
+## Procedure
+- Install Jupyter
+```
+# pip install jupyter
+```
+- Install Sqlite3 & Sqlite3 Python3 DB-API
+```
+# pkg install sqlite3
+# pkg install py36-sqlite3
+```
+## Oficial Documentation
+- [Install Sqlite3](https://www.freshports.org/databases/sqlite3/).
