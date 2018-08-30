@@ -13,6 +13,7 @@ Procedure inside of python-3.6 virtual environment.
 - Install Matplotlib
 ```
 # pkg install freetype
+# pkg install pkgconf
 # pip install matplotlib
 ```
 ## Oficial Documentation
