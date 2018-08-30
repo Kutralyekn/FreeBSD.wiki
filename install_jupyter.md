@@ -10,6 +10,11 @@ Procedure inside of python-3.6 virtual environment.
 # pkg install sqlite3
 # pkg install py36-sqlite3
 ```
+- Install Matplotlib
+```
+# pkg install freetype
+# pip install matplotlib
+```
 ## Oficial Documentation
 - [Install Sqlite3](https://www.freshports.org/databases/sqlite3/).
 ### [Back to Wiki](https://github.com/kutralyekn/FreeBSD/wiki).
