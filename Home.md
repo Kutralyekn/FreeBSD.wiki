@@ -11,3 +11,4 @@
 - [Install Python3-virtualenv](install_python3_virtualenv).
 - [Install Jupyter](install_jupyter).
 - [Install Flask](install_flask).
+- [Install Node.js](install_nodejs).
