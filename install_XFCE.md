@@ -9,6 +9,7 @@
 - Install XFCE
 ```
 # pkg install xfce
+# sysrc dbus_enable="YES"
 # echo ". /usr/local/etc/xdg/xfce4/xinitrc" > ~/.xinitrc
 ```
 - VirtualBox (To identify graphics/audio drivers)
